@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+button{
+    cursor: pointer;
+    border: none;
+    outline: none;
+    background:transparent;
+}
+input{
+    outline: none;
+    border:1px solid transparent;
+}
+img{
+    max-width: 100%;
+    display: block;
+}
+.btn{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    background-color: #007bff;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    min-height: 38px;
+}
+.container{
+    max-width: 1580px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+}
+.card{
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    transition: transform 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.card img.image{
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+.pokemon-info{
+    color: #fff;
+    font-size: 15px;
+    text-transform: capitalize;
+    font-weight: 600;
+    background-color: rgba(48, 120, 48, 0.885);
+    padding: 4px 12px;
+    border-radius: 12px;
+}
+.pokemon-three-col{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+}
+.pokemon-three-col span{
+    text-transform: capitalize;
+    font-weight: 600;
+}
+.bottom-info {
+     display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+}
+.bottom-info .pokemon-three-col p{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pokemon-search{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.pokemon-search input{
+    width: 100%;
+    max-width: 350px;
+    padding: 8px 12px;
+    font-size: 16px;
+    border-bottom:3px solid #000;
+    background-color: #ccc;
+    color: #000;
+}
+.pokemon-search input::placeholder{
+    color: #000;
+}
